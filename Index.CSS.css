@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+   margin:0;
+   padding:0;
+   font-family:"Roboto Condensed", sans-serif;
+   box-sizing:border-box ;
+}
+
+
+.head{
+height:100vh;
+background-color:antiquewhite;
+
+
+}
+.head_button{
+display: block;
+width:300px;
+height:50px;
+background-color: #f64040;
+text-decoration:none;
+color:black;
+
+}
+.head_button_2{
+background-color: #ecd0d0;
+width:300px;
+height:50px;
+}
+.head_button_3{
+background-color: #ff9090;
+width:300px;
+height:50px;
+}
+.head_title{
+    margin:auto;
+    width:fit-content;
+    font-size:150px;
+
+}
+.head_title_2{
+ color: #ecd0d0;
+}
+.head_title_3{
+    color: #ff9090;
+
+}
